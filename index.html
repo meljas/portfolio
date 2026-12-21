@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mikko Siltanen – Project portfolio 2024–2026</title>
+<meta name="description" content="Four data and machine-learning projects built with AI coding agents, each validated on unseen data.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mikko Siltanen – Project portfolio 2024–2026">
+<meta property="og:description" content="Four data and machine-learning projects built with AI coding agents, each validated on unseen data.">
+<meta property="og:image" content="https://meljas.github.io/portfolio/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:url" content="https://meljas.github.io/portfolio/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; font-size: 16px; line-height: 1.55;
+         color: #1d232a; margin: 0; background: #fff; }
+  main { max-width: 860px; margin: 0 auto; padding: 0 22px 60px; }
+  .hero { border-left: 8px solid #0f4c5c; padding: 44px 22px 30px 26px; max-width: 860px; margin: 28px auto 8px; }
+  .name { font-size: 40px; font-weight: 600; line-height: 1.1; letter-spacing: -0.01em; }
+  .subtitle { font-size: 24px; color: #0f4c5c; margin-top: 4px; }
+  .line { font-size: 17px; color: #3b4650; margin-top: 10px; }
+  .meta { font-size: 14px; color: #56616b; margin-top: 14px; }
+  .meta a, main a { color: #0f4c5c; }
+  .pdf { display: inline-block; margin-top: 16px; padding: 8px 14px; border: 1.5px solid #0f4c5c; border-radius: 6px;
+         color: #0f4c5c; text-decoration: none; font-weight: 600; font-size: 15px; }
+  .pdf:hover { background: #eef3f5; }
+  h2 { font-size: 22px; font-weight: 600; color: #0f4c5c; margin: 40px 0 10px; padding-bottom: 4px; border-bottom: 1px solid #c9d6da; }
+  h2.first { margin-top: 18px; }
+  h3 { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #4a5560; margin: 20px 0 6px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 10px; padding-left: 22px; }
+  li { margin: 0 0 6px; }
+  li::marker { color: #0f4c5c; }
+  .tools { color: #56616b; font-size: 14.5px; }
+  .tools b { color: #1d232a; }
+  .tablewrap { overflow-x: auto; margin: 6px 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; min-width: 620px; }
+  th, td { border: 1px solid #c9d6da; padding: 7px 10px; vertical-align: top; text-align: left; }
+  th { background: #eef3f5; font-weight: 600; }
+  td:nth-child(2) { white-space: nowrap; }
+  footer { max-width: 860px; margin: 0 auto; padding: 20px 22px 40px; font-size: 13px; color: #8a949c; border-top: 1px solid #e3e9eb; }
+  @media (max-width: 600px) { .name { font-size: 32px; } .subtitle { font-size: 20px; } .hero { padding: 28px 16px 20px 18px; margin-top: 12px; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="name">Mikko Siltanen</div>
+  <div class="subtitle">Project portfolio 2024–2026</div>
+  <div class="line">Machine learning and data analysis with AI coding agents · Building energy and IoT</div>
+  <div class="meta">Software architect · Tampere, Finland · <a href="https://www.linkedin.com/in/mikko-siltanen-90323422a/">LinkedIn profile</a></div>
+  <a class="pdf" href="Mikko_Siltanen_Portfolio_2024-2026.pdf">Download as PDF</a>
+</header>
+<main>
+<h2 class="first">Overview</h2>
+<p>From 2024 to December 2026, alongside my job at MeshWorks Wireless, I ran four data projects built with AI coding tools. Each one was judged on real data with tests fixed in advance.</p>
+<div class="tablewrap"><table>
+  <tr><th>Project</th><th>Period</th><th>What it is</th><th>Outcome</th></tr>
+  <tr><td>SPY options trading system</td><td>2024 – Nov 2026</td><td>Machine-learning trading system, Interactive Brokers paper account</td><td>Closed: the edge did not hold on new data</td></tr>
+  <tr><td>Stock-picking re-evaluation</td><td>Nov 2026</td><td>Rebuild and re-test of my 2018–2020 strategy</td><td>No reliable edge after 2007 in liquid US stocks</td></tr>
+  <tr><td>Global asset allocation</td><td>Nov – Dec 2026</td><td>Stocks by region, bonds and gold for a euro investor</td><td>Equal-weight mix kept: about half the S&amp;P 500’s drawdown</td></tr>
+  <tr><td>Home energy automation</td><td>Nov – Dec 2026</td><td>Heat pump, alarms and data in Home Assistant</td><td>Price-driven heating saves 7–16% of heating electricity cost</td></tr>
+</table></div>
+<p>The common thread with my MeshWorks work is building energy, IoT data and machine learning. The trading projects add strict validation of models on unseen data.</p>
+
+<h2>SPY options trading system with machine learning (2024 – Nov 2026)</h2>
+<p>I built an automated options trading system for the S&amp;P 500 ETF (SPY) and ran it on an Interactive Brokers paper account for over a year. Strict tests on unseen data showed that the edge did not hold, so I closed it in November 2026 without risking real money.</p>
+<p>The work started slowly in spring–summer 2024 with reinforcement learning, using the AI assistants available at the time. It moved to supervised models in TensorFlow, then back to reinforcement learning, from 2025 in the Windsurf AI coding editor (Claude Sonnet and GPT models). In July 2026 it was consolidated into one system, developed with Claude Code.</p>
+<h3>What I built</h3>
+<ul>
+  <li>A Python trading engine of about 17,000 lines. Backtests and live trading use the same code path, so a backtest result describes exactly what live trading would do.</li>
+  <li>An Interactive Brokers API client of about 5,500 lines: orders, positions, account data and reconciliation of the book at start-up.</li>
+  <li>Ensembles of about 30 neural-network models per role, trained with PPO (Stable-Baselines3) on 12-bar histories of daily, 60-minute and 15-minute data. Inputs: prices, VIX, selected technical, spectral and macro indicators, added one by one until they stopped helping.</li>
+  <li>Trading rules: buy calls on buy signals and puts on sell signals (long options only). Exits come from model confidence plus a trailing stop scaled by VIX. A supervised model picks the option expiry.</li>
+  <li>Parameter optimisation by grid search, scored on profit with worst-month and tail-loss terms.</li>
+  <li>Live safety: a replay of recent history at start-up, so a restarted session decides like the backtest. After a live incident I added one working close order per trade and a guard that refuses to sell more than the position.</li>
+</ul>
+<h3>How I validated it</h3>
+<ul>
+  <li>Option prices: the Black-Scholes pricing in the backtest was checked against real market option prices from 2007 to 2026 (ORATS data). The model prices were about 13% on the conservative side.</li>
+  <li>Data faults found and repaired: about 200 corrupt broker price prints per timeframe, repaired against official daily prices, and a volume-unit mix-up in the broker’s history.</li>
+  <li>Noise measured before ranking anything: two models differing only in their random seed scored +16,000 and −13,600 dollars on the same 4-month test. So I replaced short tests with a paired comparison over 79 quarters.</li>
+  <li>Walk-forward testing: models refitted yearly and judged only on the following, unseen period, with the pass rule written down before the run.</li>
+</ul>
+<h3>Result</h3>
+<ul>
+  <li>The call side carried part of its signal into unseen years (ranking accuracy, AUC, 0.605 on 2022–2025). The put side ranked below random.</li>
+  <li>The yearly-refit system passed its pre-set test for 2024–25 but lost money from August 2025 to October 2026. I closed the project on that evidence.</li>
+  <li>My best explanation is a change of market regime after 2022: inflation and interest-rate shocks, energy shocks and unpredictable US policy. Relations between markets changed: the same-hour correlation between oil and the S&amp;P 500 went from +0.65 in 2011 to −0.2 in 2025–26, and the stock–bond correlation flipped in 2022. Patterns learned from 2007–2021 data then no longer applied.</li>
+</ul>
+<p class="tools"><b>Tools:</b> Python, PyTorch, Stable-Baselines3, TensorFlow (earlier phase), Interactive Brokers API, Windsurf, Claude Code.</p>
+
+<h2>Re-evaluation of my 2018–2020 stock-picking strategy (Nov 2026)</h2>
+<p>With Claude Code I rebuilt my 2020 value-and-dip stock-picking strategy from scratch and tested it again. The rebuild reproduced the original, and the tests showed no reliable edge after 2007 in liquid US stocks.</p>
+<h3>What I built</h3>
+<ul>
+  <li>A clean Python data pipeline (DuckDB, Polars, Parquet) over my old Sharadar data: about 14,000 US stocks including delisted companies, daily prices and point-in-time fundamentals from 1999 to 2020.</li>
+  <li>A replica of the original 6,900-line Zipline strategy. It matched the original 2020 run with a daily-return correlation of 0.92.</li>
+  <li>A pre-registered study of the original signals: value (earnings and free-cash-flow yield) carried the edge, and several other filters added nothing.</li>
+  <li>A simplified strategy with a trading-cost and spread model, walk-forward tuning and a measure of overfitting. The probability of backtest overfitting was 0.59–0.73, so the tuning mostly fitted noise.</li>
+</ul>
+<h3>Result</h3>
+<ul>
+  <li>Every variant worked in 1999–2007; none gave a reliable edge after 2007 in liquid stocks.</li>
+  <li>67–72% of the original’s profit came from micro-cap stocks, and its returns went flat after 2018.</li>
+  <li>I closed the stock-picking track: buying new data for a further test was not worth it.</li>
+</ul>
+<p class="tools"><b>Tools:</b> Python, DuckDB, Polars, Claude Code.</p>
+
+<h2>Global asset allocation research (Nov – Dec 2026)</h2>
+<p>I tested whether any rule or machine-learning model could beat a simple fixed-weight global portfolio for a euro investor. None did. The equal-weight mix with band rebalancing had about half the S&amp;P 500’s worst drawdown, so it became my plan.</p>
+<h3>What I built</h3>
+<ul>
+  <li>A data pipeline from free sources (MSCI, Ken French data library, FRED, Deutsche Bundesbank, OECD, World Bank): about 1,340 series, converted to monthly euro returns from 1987.</li>
+  <li>A portfolio of eight parts: stocks in North America, Europe, Japan, emerging markets and Asia-Pacific; German and hedged US government bonds; gold.</li>
+  <li>Staged research with each stage’s pass/fail rules written and committed before running. The final test period (2021–2026) was locked in git before anyone looked at it.</li>
+  <li>Tests of risk balancing, momentum and carry tilts, 18 economic and market signals, and three machine-learning models (ridge regression, gradient boosting and a composite) in yearly walk-forward with placebo tests.</li>
+</ul>
+<h3>Result</h3>
+<ul>
+  <li>0 of 18 signals passed, and no rule or model beat the equal-weight mix.</li>
+  <li>1987–2020: Sharpe ratio 0.42 vs the S&amp;P 500’s 0.46, maximum drawdown −30% vs −60%.</li>
+  <li>2021–2026 (unseen test): drawdown −11% vs −15.5%; the S&amp;P 500 had the higher return.</li>
+  <li>Decision: no automated trading system. A simple advice tool (drift from target, suggested orders, estimated tax) is enough, and I use the result for my own investment decisions.</li>
+</ul>
+<p class="tools"><b>Tools:</b> Python, pandas, scikit-learn, Claude Code.</p>
+
+<h2>Home energy automation and heat-pump analysis (Home Assistant, Nov – Dec 2026)</h2>
+<p>With Claude Code connected to my live Home Assistant, I measured that the price-driven heating control in use since 2022 cuts the heat pump’s electricity cost by 7–16% per season. I also rebuilt the home’s alarms, maintained its 13 GB database and built analysis dashboards. The house has a NIBE F1145 ground-source heat pump on a Raspberry Pi 4 Home Assistant.</p>
+<h3>Heating and energy</h3>
+<ul>
+  <li>Saving from price-driven control: 7–16% per season (2022/23–2026/27) of the heat pump’s electricity cost, including energy, VAT, transfer and taxes, compared with buying the same energy at each day’s average price. I checked that the saving comes from the control, not from cold nights happening to be cheap.</li>
+  <li>Season comparison: dashboards compare the 2022/23–2025/26 heating seasons with the current one, which has renewed radiators and piping (spring 2026). First result: the same heat now goes in at about 5 °C lower water temperature. A model puts the efficiency gain at about 8% once the heating curve is adjusted.</li>
+  <li>Heating optimisation from the full data history: heating curve refitted for the new radiators, circulation-pump speed tests, a buffer-tank simulation, and a cost/benefit check of an inverter heat pump (about 5%, €30–50 per season).</li>
+  <li>Heat-pump lifetime and wear: lifetime counters reconstructed across a 2022 controller reset (about 34,600 operating hours and 37,000 starts since 2012), plus a wear indicator from the compressor’s hot-gas temperature.</li>
+</ul>
+<h3>Alarms and automation</h3>
+<ul>
+  <li>Leak alarms rebuilt from humidity data and tuned by replaying a year of history to cut false alarms.</li>
+  <li>Mold-risk alarm based on the VTT mould model’s critical humidity for wood.</li>
+  <li>Fixed alarm delivery: alerts had not reached email or the phone app, and now they reach both. Alerts cover open doors, frost, dishwasher leaks, stale backups and silent sensors.</li>
+  <li>Hot-water circulation: measured that circulation used about 70% of hot-water heat on a full-circulation day. The circulation pump now runs only when someone is home.</li>
+</ul>
+<h3>Maintenance and AI integration</h3>
+<ul>
+  <li>Upgraded Home Assistant from 2024.7 to 2026.11, including recovery from a database migration that timed out and rolled back.</li>
+  <li>Rescued a corrupted 13 GB database with a custom rebuild that lost only 5 records, then moved the system from SD card to SSD.</li>
+  <li>Merged about 624,000 rows of history across renamed heat-pump sensors, so the long-term charts continue.</li>
+  <li>Connected Claude Code to the live system through Home Assistant’s MCP server, for analysis, log reading and problem solving, with a backup before every change.</li>
+</ul>
+<p class="tools"><b>Tools:</b> Home Assistant, Python, SQLite, Plotly dashboards, Zigbee, LoRaWAN, Claude Code.</p>
+
+<h2>Working with AI tools</h2>
+<p>I have worked with AI since 2023: LLM applications at MeshWorks (question-answering bots and a voice assistant; LangChain, OpenAI APIs), AI assistants for coding from 2024, and AI coding agents daily since spring 2025 (Windsurf, then Claude Code from July 2026). I use them for data-heavy work where results must be checked, not trusted. My earlier trading systems (2015–2020) I wrote by hand, before such tools existed (MQL4, C++, Python).</p>
+<ul>
+  <li><b>Large code bases:</b> an AI agent working on a 17,000-line engine, with written project instructions and a decision log so that work carries over between sessions.</li>
+  <li><b>Verification first:</b> claims checked against the code and the data, tests and pass rules fixed before running, test data held back, and noise measured before comparing variants.</li>
+  <li><b>AI on live systems:</b> an agent connected to a running Home Assistant, reading data and logs, with a backup and my approval before every change.</li>
+  <li><b>Main lesson:</b> AI makes building fast, so validation becomes the real work. Each project above ended on evidence, not on hope.</li>
+</ul>
+</main>
+<footer>Mikko Siltanen · Project portfolio 2024–2026 · December 2026</footer>
+</body>
+</html>
